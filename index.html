@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elite Event Management</title>
+  <style>
+    body { margin: 0; font-family: 'Poppins', sans-serif; background: #f6f6f6; }
+    header { background: linear-gradient(135deg, #8e2de2, #4a00e0); color: white; text-align: center; padding: 50px 20px; }
+    nav { background: #2d035e; text-align: center; padding: 12px; }
+    nav a { color: #fff; margin: 0 20px; text-decoration: none; font-weight: 600; }
+    .container { width: 90%; margin: auto; padding: 30px 0; }
+    h2 { color: #4a00e0; }
+
+    /* Event List */
+    .events { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card { background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+    .card h3 { margin: 0; }
+    .btn { background: #8e2de2; color: white; padding: 10px 15px; border-radius: 6px; text-decoration: none; display: inline-block; margin-top: 10px; }
+
+    /* Booking */
+    .booking { background: #fff; padding: 25px; border-radius: 12px; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+    .booking input, .booking select { width: 100%; padding: 12px; border: 1px solid #ccc; border-radius: 6px; margin: 10px 0; }
+    .booking button { width: 100%; padding: 12px; background: #4a00e0; color: white; border: none; border-radius: 6px; font-size: 16px; cursor: pointer; }
+
+    /* Testimonials */
+    .testimonials { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .review { background: #fff; padding: 20px; border-radius: 12px; box-shadow: 0 3px 10px rgba(0,0,0,0.1); }
+    .review p { font-style: italic; }
+    .review h4 { text-align: right; color: #4a00e0; }
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Elite Event Management</h1>
+  <p>Creating unforgettable moments for every occasion 💫</p>
+</header>
+
+<nav>
+  <a href="#events">Events</a>
+  <a href="#booking">Booking</a>
+  <a href="#testimonials">Testimonials</a>
+</nav>
+
+<div class="container">
+
+  <!-- Event Listings -->
+  <section id="events">
+    <h2>Our Event Services</h2>
+    <div class="events">
+
+      <div class="card">
+        <h3>Wedding Planning</h3>
+        <p>Complete wedding decoration, venue, catering & photography.</p>
+        <a class="btn" href="#booking">Book Now</a>
+      </div>
+
+      <div class="card">
+        <h3>Corporate Events</h3>
+        <p>Seminars, product launches, award shows, and meetings.</p>
+        <a class="btn" href="#booking">Book Now</a>
+      </div>
+
+      <div class="card">
+        <h3>Birthday Parties</h3>
+        <p>Theme decorations, fun activities & entertainment.</p>
+        <a class="btn" href="#booking">Book Now</a>
+      </div>
+
+      <div class="card">
+        <h3>Concert & Live Shows</h3>
+        <p>Stage setup, sound, lighting, artist management.</p>
+        <a class="btn" href="#booking">Book Now</a>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Booking Form -->
+  <section id="booking" style="margin-top: 50px;">
+    <h2>Book Your Event</h2>
+    <div class="booking">
+      <input type="text" placeholder="Full Name" />
+      <input type="email" placeholder="Email Address" />
+      <input type="tel" placeholder="Phone Number" />
+
+      <select>
+        <option>Select Event Type</option>
+        <option>Wedding</option>
+        <option>Corporate Event</option>
+        <option>Birthday Party</option>
+        <option>Concert</option>
+      </select>
+
+      <input type="date" />
+      <button>Submit Booking</button>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section id="testimonials" style="margin-top: 50px; margin-bottom: 60px;">
+    <h2>What Our Clients Say</h2>
+    <div class="testimonials">
+
+      <div class="review">
+        <p>“Amazing team! They handled our wedding beautifully. Everything was perfect!”</p>
+        <h4>— Rhea & Ankit</h4>
+      </div>
+
+      <div class="review">
+        <p>“Professional and creative. Our corporate event was a huge success!”</p>
+        <h4>— TechNova Pvt Ltd</h4>
+      </div>
+
+      <div class="review">
+        <p>“Best event planners! My birthday party theme was so cool and unique.”</p>
+        <h4>— Karan Sharma</h4>
+      </div>
+
+    </div>
+  </section>
+
+</div>
+
+</body>
+</html>
